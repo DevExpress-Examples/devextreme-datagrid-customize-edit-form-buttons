@@ -9,6 +9,7 @@ import { GridPopupComponent } from './grid-popup/grid-popup.component';
   imports: [DxTabPanelModule, DxDataGridModule, DxToolbarModule, GridFormComponent, GridPopupComponent],
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.scss'],
+  providers: [Service],
 })
 export class AppComponent {
   employees: Employee[];
