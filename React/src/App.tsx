@@ -1,5 +1,5 @@
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import TabPanel, { Item } from 'devextreme-react/tab-panel';
 import EditingPopup from './components/EditingPopup.tsx';
 import EditingForm from './components/EditingForm.tsx';
