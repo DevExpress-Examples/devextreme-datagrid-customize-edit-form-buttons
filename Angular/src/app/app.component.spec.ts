@@ -8,9 +8,12 @@ describe('AppComponent', () => {
     }).compileComponents();
   });
 
-  it('should create the app', () => {
+  it('should render the DevExtreme widgets', async () => {
     const fixture = TestBed.createComponent(AppComponent);
-    const app = fixture.componentInstance;
-    expect(app).toBeTruthy();
+    const element = fixture.nativeElement as HTMLElement;
+    fixture.detectChanges();
+    await vi.waitFor(() => {
+      expect(element.querySelectorAll('#grid-popup .dx-data-row').length).toBe(5);
+    });
   });
 });
